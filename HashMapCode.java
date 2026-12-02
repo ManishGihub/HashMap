@@ -134,6 +134,7 @@ public class HashMapCode{
     }
 
     public static void main(String[] args) {
+        
         HashMap<String,Integer> map = new HashMap<>();
         map.put("India", 190);
         map.put("US", 100);
