@@ -3,6 +3,7 @@ import java.util.*;
 public class HashMapCode{
 
     static class HashMap<K,V>{
+        
         private class Node{
             K key;
             V value;
